@@ -51,6 +51,7 @@ Available positions:
 - `wit` - Witness
 - `jur` - Juror (2.6+)
 - `sea` - Seance (2.6+)
+- Custom positions are supported by 2.8.0 (any position name would seek for <posname>.png and <posname>_overlay.png in the background folder)
 
 ## Advanced features
 
@@ -60,12 +61,19 @@ Available positions:
 
 #### Color
 
-Wrapping text with these characters will set the text inside of them to the associated color.
+Wrapping text with these characters will set the text inside of them to the associated color. You can also highlight text and use the color dropdown to set that text.
 
-- `(` and `)` (parentheses) - blue
-- \` (backtick) - green
-- `|` (vertical bar) - orange
-- `[` and `]` (square brackets) - grey
+All text color markdown characters are set up in base/misc/default/config.ini. Custom chat boxes for characters (referenced by chat = <name>, seeking for base/misc/<name>/...) can have their own unique markdown characters and colors. (2.8+)
+
+The defaults are:
+- `(` and `)` (parentheses) - blue, markdown characters not removed
+- \` (backtick) - green, markdown characters removed
+- `|` (vertical bar) - orange, markdown characters removed
+- `~` (tilde) - red, markdown characters removed (2.8+)
+- `<` and `>` (arrows) - yellow, markdown characters not removed (2.8+)
+- `Ё` (cyrillic letter) - pink, markdown characters removed (using color dropdown recommended) (2.8+)
+- `№` (number sign) - cyan, markdown characters removed (using color dropdown recommended) (2.8+)
+- `[` and `]` (square brackets) - grey, markdown characters not removed
 
 #### Speed
 
@@ -78,11 +86,14 @@ Hello there! This text goes at normal speed.} Now, it's a bit faster!{ Now, it's
 
 #### Position
 
-If you begin a message with `~~` (two tildes), the two tildes are removed and the message is centered.
+If you begin a message with `~~` (two tildes), the characters are removed and the message is centered.
+If you begin a message with `~>` (tilde and arrow right), the characters are removed and the message will align to right. (2.8+)
+If you begin a message with `<>` (arrow left and arrow right), the characters are removed and the message will be justified (match the width of the chat box like in newspapers) (2.8+)
 
 ### Pairing (2.6+)
 
-If two players are in the same position and select each other's characters using the in-game pair list (or with `/pair [id]`), they will appear alongside each other. You can set the offset of your character using the provided spinbox (or with `/offset [percentage]`).
+If two players are in the same position and select each other's characters using the in-game pair list (or with `/pair [id]`), they will appear alongside each other. You can set the offset of your character using the provided spinbox (or with `/offset [percentage]`). The offset will also work even if you're not paired with anyone.
+There is also a dropdown (2.8+) that allows you to put yourself in front or behind someone else.
 
 ### Non-interrupting preanimations (2.6+)
 

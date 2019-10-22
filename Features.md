@@ -6,7 +6,8 @@ Type in a message in the gray box under the viewport, select an emote, and press
 
 ### Emotes
 
-An emote represents a set of animations played while the character is speaking and idle. Some emotes also contain a preanimation, which is played before the text is said by the character.
+An emote represents an image or animation the character will play when you use the In-character chat. If the character is set up for it, they will also have talking (b) and idle (a) animation play during your message.
+Character emotes could also support Pre-animation, or an animation that plays before showing your message alongside the talking animation (if set up).
 
 ### Interjections (shouts)
 
@@ -14,16 +15,15 @@ Select an interjection to toggle it. When you send a message, it will interrupt 
 
 ### Out-of-character chat
 
-This is a general-purpose chat isolated within areas to discuss matters without interrupting cases. You must enter a name before chatting.
+A general-purpose chat to communicate outside of the In-Character chat. You must enter a name before chatting.
 
 ### Music list
 
-Double-click a track to play it. Some servers automatically loop the track. Green tracks are available locally; red tracks are not.
+Double-click a track to play it. Right-click to list additional options for playing the track, as well as collapse/expand the categories. Green tracks are available locally; red tracks are not. All music loops client-side unless the server dictates otherwise.
 
 ### Areas
 
-Servers have multiple areas to hold multiple cases simultaneously. Double-click an area in the music list to switch to it. (The reason that
-areas are in the music list is a historical one.)
+Most servers contain an area system, allowing you to traverse through multiple isolated areas for in-character chat. Double-click an area in the area manager (A/M switch) to switch to it.
 
 ### Judge controls
 

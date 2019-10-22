@@ -53,6 +53,14 @@ Available positions:
 - `sea` - Seance (2.6+)
 - Custom positions are supported by 2.8.0 (any position name would seek for <posname>.png and <posname>_overlay.png in the background folder)
 
+### Effects
+
+todo: this
+
+### Sound List
+
+todo: this
+
 ## Advanced features
 
 ### Markup language
@@ -107,3 +115,6 @@ You can set a custom in-character name using the provided text box. An option in
 
 Areas can be listed by clicking the A/M button (or `/switch_am`). The statuses of such areas are displayed (and updated automatically) if the server has 2.6+ support.
 
+### Iniswapping List (2.8+)
+
+todo: this

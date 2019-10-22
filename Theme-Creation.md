@@ -20,6 +20,8 @@ Therefore, to center the button, we do it this way: `x = 800/2 - 64/2, y = 600/2
 
 It is recommended to create a mock-up of how you want your theme to look like in a graphics editing program, as you can later region-select various elements to gather their `x, y` coordinates and `width, height`.
 
+PLEASE BE WARNED: Some theme elements are **relative position**. This means that they're not using the global coordinate system, but the coordinate system *relative to another ui element*. Such is the case for `showname`, `message`, `chat_arrow`
+
 ## Lobby
 ### h
 
@@ -263,6 +265,13 @@ chatbox = 0, 178, 256, 104
 ; defensedesk.png and prosecutiondesk.png
 ao2_chatbox = 0, 178, 256, 104
 
+; Where you type to make an IC chat message
+ic_chat_message = 2, 283, 250, 23
+
+; IC chat message if the current background's folder contains stand.png,
+; defensedesk.png and prosecutiondesk.png
+ao2_ic_chat_message = 2, 283, 250, 23
+
 ; **COORDINATE SYSTEM RELATIVE TO "chatbox"/"ao2_chatbox"**
 ; x/y coordinates 0,0 will start at top-left of the "chatbox"/"ao2_chatbox" for everything below until specified otherwise.
 ; ****
@@ -288,13 +297,6 @@ message = 10, 12, 242, 89
 
 ; A chat indicator alerting us the chat ticker isn't active (text is no longer being processed).
 chat_arrow = 245, 84, 11, 9
-
-; Where you type to make an IC chat message
-ic_chat_message = 2, 283, 250, 23
-
-; IC chat message if the current background's folder contains stand.png,
-; defensedesk.png and prosecutiondesk.png
-ao2_ic_chat_message = 2, 283, 250, 23
 
 ;
 ; Evidence system

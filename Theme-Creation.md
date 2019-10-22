@@ -20,7 +20,8 @@ Therefore, to center the button, we do it this way: `x = 800/2 - 64/2, y = 600/2
 
 It is recommended to create a mock-up of how you want your theme to look like in a graphics editing program, as you can later region-select various elements to gather their `x, y` coordinates and `width, height`.
 
-PLEASE BE WARNED: Some theme elements are **relative position**. This means that they're not using the global coordinate system, but the coordinate system *relative to another ui element*. Such is the case for `showname`, `message`, `chat_arrow` (which are relative to `ic_chat_message`/`ao2_ic_chat_message`),
+PLEASE BE WARNED: Some theme elements are **relative position**. This means that they're not using the global coordinate system, but the coordinate system *relative to another ui element*. Such is the case for `showname`, `message`, `chat_arrow`, which are relative to `ic_chat_message`/`ao2_ic_chat_message`,
+
 `evidence_button`,
 `evidence_name`,
 `evidence_load`,
@@ -33,7 +34,9 @@ PLEASE BE WARNED: Some theme elements are **relative position**. This means that
 `evidence_button_size`,
 `evidence_left`,
 `evidence_right`,
-`evidence_overlay` which are relative to `evidence_background`, and finally, `evidence_delete`
+`evidence_overlay` which are relative to `evidence_background`, and finally,
+
+`evidence_delete`,
 `evidence_image_name`,
 `evidence_image_button`,
 `evidence_x`,

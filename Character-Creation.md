@@ -32,22 +32,26 @@ side = def
 #If present in the .ini, the blip sound effect to use, seeking for 'sfx-blip[gender].wav' in your base/sounds folder.
 gender = male
 
-#If present in the .ini, and not blank, 
-chat = 
+#If present in the .ini and not blank, this will use the chat box for the character found in base/misc/<chat>/ folder.
+chat = default
 
-#
-chat_font = 
+#If present in the .ini and not blank, set the chat font to specified font name for this character.
+chat_font = Arial
 
-#
-chat_size = 
+#If present in the .ini and not -1, set the chat size for this character.
+chat_size = 10
 
-#
-shouts = 
+#If present in the .ini and not blank, this will use the interjections, zooms
+#and realization flash found in base/misc/<shouts>/ folder.
+shouts = default
 
-#
-effects = 
+#If present in the .ini and not blank, this will use the custom effects in addition to the default ones
+# found in base/misc/<effects>/ folder.
+effects = default/effects
 
-#The custom realization sound effect to play
+#If present in the .ini and not blank, the custom realization sound effect to play found in base/sounds/general.
+# Otherwise will play the realization sound effect defined in courtroom_sounds.ini of the current theme
+# (or default if not found)
 realization = realization 
 ```
 
@@ -76,9 +80,15 @@ Number = 4
 #  1 = set "pre" tick on to use preanimation. Interjections also automatically force preanimations.
 #  2 = This one is set automatically when objections are used with "pre" tick on.
 #  3 = Unused
-#  4 = Set "pre" tick on to use preanimation, as well as use the zoom background. This one is set automatically when the "pre" tick is on during a zoom.
-#  5 = Use the zoom background for this emote, where pos pro/hlp/wit will use prosecution_speedlines while other pos use defense_speedlines. You can have both images/animations located inside the character folder or, if those are not found, it will try to find one in the currently used theme, or the default theme. If all of those are not found it will throw out a missingno.
-#  6 = Same as 5 except do so with the preanimation playing too. This one is set automatically when objections are used with "pre" tick on during a zoom (5).
+#  4 = Set "pre" tick on to use preanimation, as well as use the zoom background.
+#      This one is set automatically when the "pre" tick is on during a zoom.
+#  5 = Use the zoom background for this emote, where pos pro/hlp/wit will use
+#      prosecution_speedlines while other pos use defense_speedlines. You can
+#      have both images/animations located inside the character folder or, if
+#      those are not found, it will try to find one in the currently used theme,
+#      or the default theme. If all of those are not found it will throw out a missingno.
+#  6 = Same as 5 except do so with the preanimation playing too. This one is set
+#      automatically when objections are used with "pre" tick on during a zoom (5).
 #desk_mod - 
 #  -1 = Show the bg overlay (desk) when this emote is used for all pos except jud/hld/hlp.
 #  0 = Hide the bg overlay (desk) when this emote is used.

@@ -1,1 +1,104 @@
-hhhh
+# Introduction
+
+Making characters may look intimidating at first glance, but it's simpler than it looks. This guide will cover the process of setting up the folders, char.ini, emotes and buttons. Creating the actual animations is beyond the scope of this tutorial.
+
+## How filepath references work
+
+`../` means to "leave one folder", so `../../` means to "leave two folders". You can also do nested folders, such as `folder/emote.gif`. This system applies anywhere that demands a pathname, such as emote name, sound name, etc.
+
+## Setting up the folder structure
+
+For idle/talking animations, your image needs to either have an (a) or (b) prefix, or, alternatively, be contained inside the (a) folder. For example: `base/characters/Phoenix/(a)/normal.gif`, `base/characters/Phoenix/(b)/normal.gif`. If your emote does not need a distinction between idle/talking, you don't need the prefix so long as the animation path is correct.
+
+The prefix is not needed for preanimations, which is animations that are played before transitioning into the talking/idle animation.
+
+# Char.ini settings and options
+
+## Character Options tag
+```ini
+[Options]
+#The folder name. This should match the folder where the char.ini is found.
+name = Phoenix
+
+#The showname to display for this character.
+showname = Wright
+
+#If 'false', use a blank showname. Anything else is considered 'true' and 'showname=' will be used.
+needs_showname = true
+
+#If present in the .ini, the default position for this character when first picked. Otherwise will be the 'wit' pos.
+side = def
+
+#If present in the .ini, the blip sound effect to use, seeking for 'sfx-blip[gender].wav' in your base/sounds folder.
+gender = male
+
+#If present in the .ini, and not blank, 
+chat = 
+
+#
+chat_font = 
+
+#
+chat_size = 
+
+#
+shouts = 
+
+#
+effects = 
+
+#The custom realization sound effect to play
+realization = realization 
+```
+
+## Preanimation Timings tag
+```ini
+[Time]
+#preanim_name is the reference to the animation (can be a nested folder such as anim/shock which would seek base/characters/Phoenix/anim/shock.gif). The number afterwards dictates how long the preanim will be in N*60 milliseconds.
+preanim_name1 = 0
+preanim_name2 = 1
+```
+
+## Emotions tag
+
+```ini
+[Emotions]
+#The number of emotion indexes that will be read when the character is loaded.
+Number = 4
+
+#Emote index = Emote display name # preanimation reference # talking/idle reference # emote_mod # desk_mod
+#Emote index - the index of the emote in the emote list.
+#Emote display name - the name of the emote to display in tooltips and emote dropdown.
+#Preanimation reference - the filepath reference to the preanimation starting from the same folder as char.ini.
+#Talking/idle reference - the filepath reference to the talking/idle animation starting from the same folder as char.ini, or (a) (b) folders if found.
+#emote_mod -
+#  0 = set "pre" tick off, skipping preanimation. Interjections automatically set it to 1.
+#  1 = set "pre" tick on to use preanimation. Interjections also automatically force preanimations.
+#  2 = This one is set automatically when objections are used with "pre" tick on.
+#  3 = Unused
+#  4 = Set "pre" tick on to use preanimation, as well as use the zoom background. This one is set automatically when the "pre" tick is on during a zoom.
+#  5 = Use the zoom background for this emote, where pos pro/hlp/wit will use prosecution_speedlines while other pos use defense_speedlines. You can have both images/animations located inside the character folder or, if those are not found, it will try to find one in the currently used theme, or the default theme. If all of those are not found it will throw out a missingno.
+#  6 = Same as 5 except do so with the preanimation playing too. This one is set automatically when objections are used with "pre" tick on during a zoom (5).
+#desk_mod - 
+#  -1 = Show the bg overlay (desk) when this emote is used for all pos except jud/hld/hlp.
+#  0 = Hide the bg overlay (desk) when this emote is used.
+#  1 = Show the bg overlay (desk) when this emote is used.
+1 = Normal#anim/shocked#normal#0#1
+2 = Zoom#anim/zoom#zoom#5#0
+```
+
+## Sound Name tag
+
+```ini
+[SoundN]
+#gay
+
+```
+
+## Sound Time tag
+
+```ini
+[SoundT]
+#Index of the emote for which the sound delay is dictated. The number afterwards dictates how long until the sound plays in N*60 milliseconds.
+1 = 
+```

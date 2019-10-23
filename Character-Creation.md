@@ -18,6 +18,18 @@ For idle/talking animations, your image needs to either have an `(a)` or `(b)` p
 
 The prefix is not needed for preanimations, which is animations that are played before transitioning into the talking/idle animation.
 
+## Custom Objections
+
+For your character to have a fourth custom interjection there must be an image/animation and sound effect both named `custom` in the same folder where the `char.ini` is. If you set it up correctly the client will show a new "Custom" button.
+
+## Custom Sound List
+
+a
+
+## Ini-swaps aka alternate costumes, etc.
+
+b
+
 # Char.ini settings and options
 
 ## Character Options tag

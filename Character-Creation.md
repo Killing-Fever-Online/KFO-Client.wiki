@@ -152,3 +152,12 @@ sound = 1
 #Frame 32 screen flash = true. Does not play realization sound effect.
 32 = 1
 ```
+
+## Frame Screenshake Tag
+
+```ini
+#Replace pre-salute with the reference to the animation for which to set this screenshake to
+[pre-salute_FrameScreenshake]
+#Frame 32 screenshake = true.
+32 = 1
+```

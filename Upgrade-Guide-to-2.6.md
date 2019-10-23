@@ -26,8 +26,6 @@
 	- Add a sound effect for `guilty`, for example: `guilty = sfx-guilty.wav`.
 	- Add a sound effect for the case alerts. They work similarly to modcall alerts, or callword alerts. For example: `case_call = sfx-triplegavel-soj.wav`.
 - In your `courtroom_design.ini`, place the following new UI elements as desired:
-	- `log_limit_label`, which is a simple text that explains what the spinbox with the numbers is. Needs an X, Y, width, height number.
-	- `log_limit_spinbox`, which is the spinbox for the log limit, allowing you to set the size of the log limit in-game. Needs the same stuff as above.
 	- `ic_chat_name`, which is an input field for your custom showname. Needs the same stuff.
 	- `ao2_ic_chat_name`, which is the same as above, but comes into play when the background has a desk.
 		- Further comments on this: all `ao2_` UI elements come into play when the background has a desk. However, in AO2 nowadays, it's customary for every background to have a desk, even if it's just an empty gif. So you most likely have never seen the `ao2_`-less UI elements ever come into play, unless someone mis-named a desk or something.

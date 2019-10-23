@@ -118,3 +118,7 @@ todo: this
 ### Iniswapping List (2.8+)
 
 todo: this
+
+### Additive Text (2.8+)
+
+If supported by the sever, when ticked on, your next message will be added on top of your previous one.

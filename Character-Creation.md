@@ -101,14 +101,54 @@ Number = 4
 
 ```ini
 [SoundN]
-#gay
-
+#Index of the emote for which a defined sound will be played if "pre" tick is on.
+# Seeks base/sounds/general/<sound> folder. Won't play any sound if not found.
+1 = 0
+2 = sound
 ```
 
 ## Sound Time tag
 
 ```ini
 [SoundT]
-#Index of the emote for which the sound delay is dictated. The number afterwards dictates how long until the sound plays in N*60 milliseconds.
-1 = 
+#Index of the emote for which the sound delay is dictated.
+# The number afterwards dictates how long until the sound plays in N*60 milliseconds.
+1 = 0
+```
+
+## Sound Loop tag
+
+```ini
+[SoundL]
+#Index of the emote for which the sound should be looping. If 1, loop. If 0, don't loop.
+1 = 0
+2 = 1
+
+#It's also possible to define which specific sounds should loop if used through sound list like this:
+sound = 1
+```
+
+
+## Frame SFX Tag
+
+```ini
+#Replace pre-minigun with the reference to the animation for which to set this frame sfx to
+[pre-minigun_FrameSFX]
+#Frame number for which the specified sound should play.
+10 = soj-sarge-hatch
+18 = soj-sarge-extend
+40 = soj-sarge-cock
+50 = soj-sarge-shoot
+180 = soj-sarge-retract
+204 = soj-armie-drone-set
+212 = soj-sarge-hatch
+```
+
+## Frame Realization Tag
+
+```ini
+#Replace pre-salute with the reference to the animation for which to set this screen flash to
+[pre-salute_FrameRealization]
+#Frame 32 screen flash = true. Does not play realization sound effect.
+32 = 1
 ```

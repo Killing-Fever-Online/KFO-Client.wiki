@@ -77,6 +77,7 @@ realization = realization
 ```ini
 [Time]
 #preanim_name is the reference to the animation (can be a nested folder such as anim/shock which would seek base/characters/Phoenix/anim/shock.gif). The number afterwards dictates how long the preanim will be in N*60 milliseconds.
+# Since version 2.8+ this is no longer required for preanimations to work.
 preanim_name1 = 0
 preanim_name2 = 1
 ```

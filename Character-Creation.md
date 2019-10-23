@@ -6,11 +6,15 @@ Making characters may look intimidating at first glance, but it's simpler than i
 
 `../` means to "leave one folder", so `../../` means to "leave two folders". You can also do nested folders, such as `folder/emote.gif`. This system applies anywhere that demands a pathname, such as emote name, sound name, etc.
 
+## Supported image formats
+
+`png`, `gif`, `webp` are all supported. `webp` format should be the best choice for animations due to its compression algorithms and optimizations.
+
 ## Setting up the folder structure
 
 The character themselves are usually found in `base/characters/Phoenix`. A char.ini must be present in that folder for it to be recognized as a valid character.
 
-For idle/talking animations, your image needs to either have an (a) or (b) prefix, or, alternatively, be contained inside the (a) folder. For example: `base/characters/Phoenix/(a)/normal.gif`, `base/characters/Phoenix/(b)/normal.gif`. If your emote does not need a distinction between idle/talking, you don't need the prefix so long as the animation path is correct.
+For idle/talking animations, your image needs to either have an `(a)` or `(b)` prefix such as `(a)normal.gif` and `(b)normal.gif`, or, alternatively, be contained inside the (a) folder. For example: `base/characters/Phoenix/(a)/normal.gif`, `base/characters/Phoenix/(b)/normal.gif`. If your emote does not need a distinction between idle/talking, you don't need the prefix so long as the animation path is correct.
 
 The prefix is not needed for preanimations, which is animations that are played before transitioning into the talking/idle animation.
 

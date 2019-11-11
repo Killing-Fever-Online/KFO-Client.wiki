@@ -30,6 +30,10 @@ a
 
 b
 
+## Additional effects for the effects system
+
+c
+
 # Char.ini settings and options
 
 ## Character Options tag
